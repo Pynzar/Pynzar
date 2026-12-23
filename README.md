@@ -38,10 +38,10 @@
 ## Образование
 
 <picture>
-  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-card-mobile-dark.png">
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-card-mobile-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-card-dark.png">
-  <img width="616" src="./assets/contacts/polytech-education-card-light.png" alt="Санкт-Петербургский политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией.">
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-panel-mobile-dark.png">
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-panel-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-panel-dark.png">
+  <img width="752" src="./assets/contacts/polytech-panel-light.png" alt="Политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией.">
 </picture>
 
 <h2>Опыт работы:</h2>
