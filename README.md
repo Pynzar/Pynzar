@@ -42,14 +42,14 @@
   <img width="752" src="./assets/contacts/polytech-education-compact.svg" alt="Политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016 – 2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020 – 2022: Экономика и управление организацией.">
 </picture>
 
-<h2>Опыт работы:</h2>
+## Опыт работы
 
-<h3>1. Группа компаний Лагранж</h3>
-<a href="https://lagrangegroup.ru/" target="blank"><img align="left" src="https://lagrangegroup.pt/wp-content/uploads/2022/12/logo.png" width="350"/></a>
-<p style="text" align="center";"> <br><b>Апрель 2024 — по настоящее время</b>
-<br><b>Должность:</b>  <i>Финансовый аналитик</i> <br><a href="https://github.com/Pynzar/LagrangeGroup" target="blank"><b>Опыт работы в данной компании</b></a></p>
-
-
+<a href="https://github.com/Pynzar/LagrangeGroup">
+  <picture>
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-work-profile-mobile.svg">
+    <img width="752" src="./assets/contacts/lagrange-work-profile.svg" alt="Группа компаний «Лагранж». Аналитик. Апрель 2024 – декабрь 2026. 2 года 9 месяцев. Подробнее об опыте.">
+  </picture>
+</a>
 
 
 ___
