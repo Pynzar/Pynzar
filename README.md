@@ -46,10 +46,10 @@
 
 <p>
 <picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-timeline-mobile.svg">
-  <img align="top" width="100%" src="./assets/contacts/lagrange-timeline.svg" alt="ГК «Лагранж». Финансовый аналитик / Аналитик данных. Апрель 2024 – декабрь 2026. 2 года 9 месяцев.">
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-work-final-mobile.svg">
+  <img align="top" width="100%" src="./assets/contacts/lagrange-work-final.svg" alt="ГК «Лагранж». Финансовый аналитик / Аналитик данных. Апрель 2024 – декабрь 2026. 2 года 9 месяцев.">
 </picture><br>
-<picture><source media="(max-width: 620px)" width="52.88%" height="1" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-detail-spacing.svg"><img width="29.12%" height="1" src="./assets/contacts/lagrange-detail-spacing.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><picture><source media="(max-width: 620px)" width="46%" height="21" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-timeline-detail.svg"><img width="158" height="21" src="./assets/contacts/lagrange-timeline-detail.svg" alt="Подробнее об опыте →"></picture></a>
+<picture><source media="(max-width: 620px)" width="46.03%" height="1" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-detail-spacing.svg"><img width="32.31%" height="1" src="./assets/contacts/lagrange-detail-spacing.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><picture><source media="(max-width: 620px)" width="52%" height="24" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-work-final-detail.svg"><img width="184" height="24" src="./assets/contacts/lagrange-work-final-detail.svg" alt="Подробнее об опыте →"></picture></a>
 </p>
 
 
