@@ -44,12 +44,13 @@
 
 ## Опыт работы
 
+<p>
 <picture>
   <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-work-card-mobile.svg">
-  <img width="752" src="./assets/contacts/lagrange-work-card.svg" alt="Группа компаний «Лагранж». Аналитик. Апрель 2024 – декабрь 2026. 2 года 9 месяцев.">
-</picture>
-
-<p align="right"><a href="https://github.com/Pynzar/LagrangeGroup">Подробнее об опыте →</a></p>
+  <img width="100%" src="./assets/contacts/lagrange-work-card.svg" alt="Группа компаний «Лагранж». Аналитик. Апрель 2024 – декабрь 2026. 2 года 9 месяцев.">
+</picture><br>
+<picture><source media="(max-width: 620px)" width="62" height="1" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-detail-spacing.svg"><img width="60%" height="1" src="./assets/contacts/lagrange-detail-spacing.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><img width="158" height="21" src="./assets/contacts/lagrange-detail-link.svg" alt="Подробнее об опыте →"></a>
+</p>
 
 
 ___
