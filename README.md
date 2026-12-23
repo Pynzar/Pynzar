@@ -35,39 +35,29 @@
 
 </details>
 
-<h2>Образование:</h2>
+## Образование
 
-<img src="https://www.spb-school.gazprom.ru/upload/iblock/fa8/iex85ittjrowie49y4mrvlokok38wacf/Политех.jpg" align="left" width="300"/>
+<p>
+  <img align="left" width="58" height="58" src="./assets/contacts/polytech-emblem.png" alt="Авторская эмблема Политеха">
+  <strong>Санкт-Петербургский политехнический университет Петра Великого</strong><br>
+  Высшая инженерно-экономическая школа
+</p>
 
-<div id="header" align="center"> <h3>Высшая инженерно-экономическая школа</h3> </div>
-  <b>Бакалавр</b> - Мировая экономика, финансовые рынки и институты <i>(2016 - 2020 г.)</i>
-  <br><b>Магистр</b>- Экономика и управление организацией <I>(2020 - 2022 г.)</I>
-<br><br><br>
+> 🟢 **2016–2020 · Бакалавриат**<br>
+> Мировая экономика, финансовые рынки и институты
+>
+> 🟢 **2020–2022 · Магистратура**<br>
+> Экономика и управление организацией
+>
+> <details>
+> <summary>🟢 <strong>Дополнительное образование</strong></summary>
+>
+> - [Stepik](https://stepik.org/users/651464041/) — профиль с пройденными курсами.
+> - [SQL Academy](https://sql-academy.org/ru/guide) — практические задания по SQL.
+>
+> </details>
 
-<details>
-   <summary><b>Дополнительное образование :mortar_board: :</b> </summary>
-  Все пройденные курсы и сертификаты к ним отображены <a href="https://github.com/Pynzar/Diplomas-and-certificates/tree/main" target="blank"><b>тут</b></a>
-  <br>По мере прохождения новых курсов вышеуказанный раздел будет обновляться. 
-  <br><br>Ниже хочу поделиться своими ресурсами для обучения:<br><br>
-  
-  <details>
-   <summary><b>Посмотреть курсы :mag_right: :</b> </summary>
-
-_ _ _
- 
-<a href="https://stepik.org" target="blank"><img align="right" src="https://theme.zdassets.com/theme_assets/2197147/05bc1afb66ec7da4c7369771042c31bd195bece6.png" width="400"/></a>
-<b>Stepik</b> - <a href="https://stepik.org/users/651464041/" target="blank"><i>ссылка на профиль</i></a>
-
-**Stepik** обладает большим выбором курсов по разным направлениям, удобными интерактивными заданиями с моментальной проверкой результатов Кроме того, на платформе можно общаться с другими учащимися и преподавателями, получая поддержку и обратную связь.
-  
-_ _ _
-  
-<a href="https://sql-academy.org/ru/guide" target="blank"><img align="left" src="https://sql-academy.org/static/logo.svg" width="350"/></a>
-**SQL-Academy** привлекает практическими заданиями, доступным объяснением материала, системой обратной связи, элементами геймификации и поддержкой сообщества.
-
-_ _ _
-</details>
-</details>
+[Дипломы и сертификаты](https://github.com/Pynzar/Diplomas-and-certificates)
 
 <h2>Опыт работы:</h2>
 
