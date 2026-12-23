@@ -38,8 +38,8 @@
 ## Образование
 
 <picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-live-mobile.svg">
-  <img width="752" src="./assets/contacts/polytech-education-live-wide.svg" alt="Политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией.">
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-compact-mobile.svg">
+  <img width="752" src="./assets/contacts/polytech-education-compact.svg" alt="Политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016 – 2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020 – 2022: Экономика и управление организацией.">
 </picture>
 
 <h2>Опыт работы:</h2>
