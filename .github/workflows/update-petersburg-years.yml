@@ -1,0 +1,68 @@
+name: Update years in Saint Petersburg
+
+on:
+  schedule:
+    - cron: "23 5 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update the counter
+        run: |
+          python3 - <<'PY'
+          import re
+          from datetime import date
+          from pathlib import Path
+
+          moved_in = 2016
+          years = date.today().year - moved_in
+          last_two = years % 100
+          last_digit = years % 10
+          if 11 <= last_two <= 14:
+              unit = "лет"
+          elif last_digit == 1:
+              unit = "год"
+          elif 2 <= last_digit <= 4:
+              unit = "года"
+          else:
+              unit = "лет"
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          marker = "<!-- spb-years -->"
+          lines = list(re.finditer(
+              rf"^.*{re.escape(marker)}[ \t]*$", text, flags=re.MULTILINE
+          ))
+          if len(lines) != 1:
+              raise SystemExit("Expected exactly one Saint Petersburg counter in README.md")
+          line = lines[0]
+          new_line, matches = re.subn(
+              r"\*\*[0-9]+ (?:год|года|лет)\*\*",
+              f"**{years} {unit}**",
+              line.group(),
+          )
+          if matches != 1:
+              raise SystemExit("Expected exactly one bold year count on the counter line")
+          updated = text[:line.start()] + new_line + text[line.end():]
+          if updated != text:
+              readme.write_text(updated, encoding="utf-8")
+          print(f"Verified year count: {years} {unit}")
+          PY
+      - name: Save updated README
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md
+          git commit -m "Update years in Saint Petersburg"
+          git push origin HEAD:main
