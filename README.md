@@ -1,13 +1,15 @@
 
-<h2>Давайте знакомиться<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px"> :</h2> 
+## Давайте знакомиться 👋 <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" alt="">
 
-<p style="text" align="center";"> Меня зовут <b>Евгений</b>. Мне 26 лет :shipit: </p>
-<h3 align="center"></h3>
+<p align="center">Привет, я <strong>Евгений</strong>, аналитик данных из Санкт-Петербурга.</p>
+
+<p align="center">📊 Автоматизирую отчётность, объединяю данные из разных систем и настраиваю проверки.</p>
+
 <p align="center">
-<a href="https://t.me/slammyone" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/telegram.svg" alt="" height="30" width="40" /></a>
-<a href="https://discord.com/users/slamonelove" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/discord.svg" alt="" height="30" width="40" /></a>
-<a href="https://vk.com/e.pynzar" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/vk.svg" alt="" height="30" width="40" /></a>
-<a href="http://www.instagram.com/e.pynzar" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="" height="30" width="40" /></a>
+  <a href="https://t.me/e_pynzar"><img src="./assets/contacts/telegram.png" width="40" height="40" alt="Telegram"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://vk.com/e.pynzar"><img src="./assets/contacts/vk.png" width="40" height="40" alt="ВКонтакте"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/e.pynzar/"><img src="./assets/contacts/instagram.png" width="40" height="40" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://spb.hh.ru/resume/c3338617ff09a986780039ed1f44414356794c"><img src="./assets/contacts/hh.png" width="40" height="40" alt="Резюме на hh.ru"></a>
 </p>
 <details>
   <summary>Подробнее :arrow_heading_down: </summary>
