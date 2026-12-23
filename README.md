@@ -37,22 +37,12 @@
 
 ## Образование
 
-<table>
-  <tr>
-    <td width="228" valign="middle">
-      <img width="62" src="./assets/contacts/polytech-emblem.png" alt="Эмблема Политеха"><br>
-      <strong>Санкт-Петербургский политехнический университет Петра Великого</strong><br>
-      <sub>Высшая инженерно-экономическая школа</sub>
-    </td>
-    <td valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-degrees-dark.png">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-degrees-light.png">
-        <img width="398" src="./assets/contacts/polytech-degrees-light.png" alt="Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией.">
-      </picture>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-card-mobile-dark.png">
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-card-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-card-dark.png">
+  <img width="616" src="./assets/contacts/polytech-education-card-light.png" alt="Санкт-Петербургский политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией.">
+</picture>
 
 <h2>Опыт работы:</h2>
 
