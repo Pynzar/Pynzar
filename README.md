@@ -43,19 +43,21 @@
   Высшая инженерно-экономическая школа
 </p>
 
-> 🟢 **2016–2020 · Бакалавриат**<br>
-> Мировая экономика, финансовые рынки и институты
->
-> 🟢 **2020–2022 · Магистратура**<br>
-> Экономика и управление организацией
->
-> <details>
-> <summary>🟢 <strong>Дополнительное образование</strong></summary>
->
-> - [Stepik](https://stepik.org/users/651464041/) — профиль с пройденными курсами.
-> - [SQL Academy](https://sql-academy.org/ru/guide) — практические задания по SQL.
->
-> </details>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/education-roadmap-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/education-roadmap-light.png">
+    <img width="438" src="./assets/contacts/education-roadmap-light.png" alt="Дорожная карта образования. Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией. Дополнительное образование.">
+  </picture>
+</p>
+
+<details>
+<summary><strong>Посмотреть курсы</strong></summary>
+
+- [Stepik](https://stepik.org/users/651464041/) — профиль с пройденными курсами.
+- [SQL Academy](https://sql-academy.org/ru/guide) — практические задания по SQL.
+
+</details>
 
 [Дипломы и сертификаты](https://github.com/Pynzar/Diplomas-and-certificates)
 
