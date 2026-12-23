@@ -37,29 +37,22 @@
 
 ## Образование
 
-<p>
-  <img align="left" width="58" height="58" src="./assets/contacts/polytech-emblem.png" alt="Авторская эмблема Политеха">
-  <strong>Санкт-Петербургский политехнический университет Петра Великого</strong><br>
-  Высшая инженерно-экономическая школа
-</p>
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/education-roadmap-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/education-roadmap-light.png">
-    <img width="438" src="./assets/contacts/education-roadmap-light.png" alt="Дорожная карта образования. Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией. Дополнительное образование.">
-  </picture>
-</p>
-
-<details>
-<summary><strong>Посмотреть курсы</strong></summary>
-
-- [Stepik](https://stepik.org/users/651464041/) — профиль с пройденными курсами.
-- [SQL Academy](https://sql-academy.org/ru/guide) — практические задания по SQL.
-
-</details>
-
-[Дипломы и сертификаты](https://github.com/Pynzar/Diplomas-and-certificates)
+<table>
+  <tr>
+    <td width="228" valign="middle">
+      <img width="62" src="./assets/contacts/polytech-emblem.png" alt="Эмблема Политеха"><br>
+      <strong>Санкт-Петербургский политехнический университет Петра Великого</strong><br>
+      <sub>Высшая инженерно-экономическая школа</sub>
+    </td>
+    <td valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-degrees-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-degrees-light.png">
+        <img width="398" src="./assets/contacts/polytech-degrees-light.png" alt="Бакалавриат, 2016–2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020–2022: Экономика и управление организацией.">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <h2>Опыт работы:</h2>
 
