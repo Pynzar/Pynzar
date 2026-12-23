@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="21" viewBox="0 0 158 21" role="img" aria-labelledby="label">
+  <title id="label">Подробнее об опыте</title>
+  <style>
+    text { fill: #1f2328; font: 600 14px "Segoe UI", Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
+  </style>
+  <text x="0" y="16">Подробнее об опыте →</text>
+</svg>
