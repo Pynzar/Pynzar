@@ -37,9 +37,7 @@
 
 ## Портфолио
 
-<p><picture><img align="left" width="13%" src="./assets/contacts/analytics-portfolio-dashboard.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/analytics-and-automation"><picture><img align="right" width="104" height="42" src="./assets/contacts/analytics-portfolio-open.svg" alt="Открыть"></picture></a><strong>Аналитика данных и автоматизация</strong></p>
-
-От интеграции систем до управленческой отчётности
+<p><picture><img align="left" width="13%" src="./assets/contacts/analytics-portfolio-dashboard.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/analytics-and-automation"><picture><img align="right" width="104" height="42" src="./assets/contacts/analytics-portfolio-open.svg" alt="Открыть"></picture></a><strong>Аналитика данных и автоматизация</strong><br><picture><img width="1" height="23" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture>От интеграции систем до управленческой отчётности</p>
 
 ## Образование
 
@@ -50,9 +48,7 @@
 
 ## Опыт работы
 
-<p><picture><img align="left" width="13%" src="./assets/contacts/lagrange-profile-logo.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><picture><img align="right" width="128" height="42" src="./assets/contacts/lagrange-profile-more.svg" alt="Подробнее об опыте"></picture></a><strong>Финансовый аналитик / Аналитик данных</strong></p>
-
-<strong>ГК «Лагранж»</strong> &nbsp;·&nbsp; апр. 2024 – дек. 2026 &nbsp;·&nbsp; 2 года 9 месяцев
+<p><picture><img align="left" width="13%" src="./assets/contacts/lagrange-profile-logo.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><picture><img align="right" width="128" height="42" src="./assets/contacts/lagrange-profile-more.svg" alt="Подробнее об опыте"></picture></a><strong>Финансовый аналитик / Аналитик данных</strong><br><picture><img width="1" height="23" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><strong>ГК «Лагранж»</strong> &nbsp;·&nbsp; апр. 2024 – дек. 2026 &nbsp;·&nbsp; 2 года 9 месяцев</p>
 
 ___
 
