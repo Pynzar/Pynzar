@@ -37,23 +37,54 @@
 
 ## Портфолио
 
-<p><picture><img align="left" width="11%" src="./assets/contacts/analytics-portfolio-dashboard.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/analytics-and-automation"><picture><img align="right" width="104" height="42" src="./assets/contacts/analytics-portfolio-open.svg" alt="Открыть"></picture></a><strong>Аналитика данных и автоматизация</strong><br><picture><img width="1" height="23" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture>От интеграции систем до управленческой отчётности</p>
+<p><picture><img align="left" width="44" src="./assets/contacts/portfolio-folder.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/analytics-and-automation"><picture><img align="right" width="104" height="42" src="./assets/contacts/analytics-portfolio-open.svg" alt="Открыть"></picture></a><strong>Аналитика данных и автоматизация</strong><br><picture><img width="1" height="23" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture>От интеграции систем до управленческой отчётности</p>
 
 ## Образование
 
 <picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-tight-mobile.svg">
-  <img align="top" width="752" src="./assets/contacts/polytech-education-tight.svg" alt="Политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016 – 2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020 – 2022: Экономика и управление организацией.">
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/polytech-education-short-mobile.svg">
+  <img align="top" width="752" src="./assets/contacts/polytech-education-short.svg" alt="Политехнический университет Петра Великого. Высшая инженерно-экономическая школа. Бакалавриат, 2016 – 2020: Мировая экономика, финансовые рынки и институты. Магистратура, 2020 – 2022: Экономика и управление организацией.">
 </picture>
 
 ## Опыт работы
 
-<p><picture><img align="left" width="11%" src="./assets/contacts/lagrange-profile-logo.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><picture><img align="right" width="128" height="42" src="./assets/contacts/lagrange-profile-more.svg" alt="Подробнее об опыте"></picture></a><strong>Финансовый аналитик / Аналитик данных</strong><br><picture><img width="1" height="23" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><strong>ГК «Лагранж»</strong> &nbsp;·&nbsp; апр. 2024 – дек. 2026 &nbsp;·&nbsp; 2&nbsp;года&nbsp;9&nbsp;месяцев</p>
+<div>
+<picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/compact-mobile.svg"><source media="(max-width: 780px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/compact-tablet.svg"><img align="left" src="./assets/contacts/compact-left.svg" alt="Финансовый аналитик / Аналитик данных — ГК «Лагранж» · апр. 2024 – дек. 2026 · 2 года 9 месяцев"></picture>
+
+<details>
+<summary><strong>Подробнее&nbsp;об&nbsp;опыте</strong><picture><img height="54" align="absmiddle" width="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture></summary>
+
+<p align="justify">В ГК «Лагранж» я начинал с финансовой аналитики. Чтобы объяснить собственникам, почему менялась прибыль, я разбирался в работе подразделений и прослеживал путь данных от первичного документа до управленческого отчёта. Так я увидел, сколько времени у коллег уходит на повторный ввод и сверку одних и тех же данных.</p>
+
+<p align="justify">Я взял на себя автоматизацию этой работы. Самостоятельно настроил отчёты в 1С, объединил данные из разных источников и <strong>внедрил единую систему отчётности</strong>. Сотрудники получили готовые расчёты и могли сосредоточиться на причинах отклонений, а руководители — проверить, из каких операций сложился результат.</p>
+
+### 📊 Финансовая аналитика
+
+- Готовил управленческую отчётность по группе компаний и обсуждал результаты напрямую с собственниками и финансовым директором.
+- Контролировал исполнение бюджетов, участвовал в подготовке и защите плана расходов на техническое обслуживание и шины.
+- Анализировал рентабельность перевозок, сравнивал закупочные цены в регионах и моделировал выручку при разных тарифах и загрузке парка.
+
+### ⚙️ Данные и автоматизация
+
+- Настроил автоматическую сверку отгрузок из сервиса МойСклад с документами реализации в 1С. Расхождения вывел в отдельный список для проверки.
+- Разрабатывал дашборды с детализацией до исходных операций и Telegram-ботов, через которых руководители получали готовые сводки.
+- Проектировал и проверял вместе с сотрудниками рабочие модели в Google Таблицах. Часть этих моделей стала основой технических заданий для разработчика 1С.
+
+### 🤝 Работа с подразделениями
+
+<p align="justify">Работал с логистами, механиками, финансистами, бухгалтерией, топливным и коммерческим отделами. Вместе разбирали, где дублируется работа и почему расходятся показатели. Согласовывал правила расчёта, внедрял решения, записывал видеоинструкции и обучал новых сотрудников. <strong>Мои шаблоны отчётности стали использовать и в других филиалах группы.</strong></p>
+
+### 🛠️ Системы и инструменты
+
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/systems/systems-mobile.svg">
+  <img src="./assets/systems/systems.svg" width="752" alt="1С:Предприятие, МойСклад, Wialon, Google Таблицы, Microsoft Excel, Google Диск, Google Apps Script, Gmail и Telegram">
+</picture>
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation"><strong>Посмотреть проекты и демотаблицы →</strong></a></p>
+
+</details>
+
+</div>
 
 ___
-
-
-
-
-
-

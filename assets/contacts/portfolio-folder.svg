@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16384" height="16384" viewBox="0 0 44 44" shape-rendering="geometricPrecision" role="img">
+  <title>Портфолио · аналитика данных</title>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#214e78"/><stop offset="1" stop-color="#051e39"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2=".95" y2="1">
+      <stop stop-color="#80f2da"/><stop offset="1" stop-color="#0db6b3"/>
+    </linearGradient>
+  </defs>
+  <path fill="#123654" d="M2 35V9Q2 5 6 5H15Q17 5 19 7L22 10H36Q40 10 40 14V35Q40 39 36 39H6Q2 39 2 35Z"/>
+  <path fill="#54cfcb" d="M5 18V13Q5 10 8 10L33 7Q36 6.7 36 10V18Z"/>
+  <rect x="6" y="12" width="32" height="12" rx="2" fill="#e1f3ff"/>
+  <path fill="url(#navy)" d="M2 14H16C19 14 19 17 22 17H40C42.3 17 43.4 18.5 43 21L40 36Q39.4 39 36 39H6Q2 39 2 35Z"/>
+  <rect x="12" y="29" width="4" height="5" rx="1" fill="#afd2eb"/>
+  <rect x="19" y="25" width="4" height="9" rx="1" fill="#eaf9ff"/>
+  <rect x="26" y="21" width="4" height="13" rx="1" fill="url(#mint)"/>
+</svg>
