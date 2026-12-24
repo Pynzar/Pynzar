@@ -37,7 +37,7 @@
 
 ## Портфолио
 
-<p><picture><img align="left" width="44" src="./assets/contacts/portfolio-folder.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/analytics-and-automation"><picture><img align="right" width="104" height="42" src="./assets/contacts/analytics-portfolio-open.svg" alt="Открыть"></picture></a><strong>Аналитика данных и автоматизация</strong><br><picture><img width="1" height="23" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture>От интеграции систем до управленческой отчётности</p>
+<p><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/portfolio-row-mobile.svg"><img width="80%" src="./assets/contacts/portfolio-row.svg" alt="Аналитика данных и автоматизация. От интеграции систем до управленческой отчётности"></picture><a href="https://github.com/Pynzar/analytics-and-automation"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/portfolio-go-mobile.svg"><img width="20%" src="./assets/contacts/portfolio-go.svg" alt="Открыть"></picture></a></p>
 
 ## Образование
 
@@ -80,8 +80,6 @@
   <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/systems/systems-mobile.svg">
   <img src="./assets/systems/systems.svg" width="752" alt="1С:Предприятие, МойСклад, Wialon, Google Таблицы, Microsoft Excel, Google Диск, Google Apps Script, Gmail и Telegram">
 </picture>
-
-<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation"><strong>Посмотреть проекты и демотаблицы →</strong></a></p>
 
 </details>
 
