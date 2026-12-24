@@ -11,10 +11,8 @@
   <a href="https://www.instagram.com/e.pynzar/"><img src="./assets/contacts/instagram.png" width="40" height="40" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://spb.hh.ru/resume/c3338617ff09a986780039ed1f44414356794c"><img src="./assets/contacts/hh.png" width="40" height="40" alt="Резюме на hh.ru"></a>
 </p>
-<picture><img align="left" src="./assets/contacts/about-emoji.png" width="38" height="38" alt=""></picture>
-
 <details>
-  <summary><strong>Расскажу немного о себе</strong></summary>
+  <summary><strong>Расскажу немного о себе</strong> <picture><img src="./assets/contacts/about-emoji.png" width="38" height="38" alt=""></picture></summary>
 
 <br>
 
