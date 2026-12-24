@@ -35,6 +35,12 @@
 
 </details>
 
+## Портфолио
+
+<h3><picture><img align="left" width="13%" src="./assets/contacts/analytics-portfolio-dashboard.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/analytics-and-automation"><picture><img align="right" width="104" height="42" src="./assets/contacts/analytics-portfolio-open.svg" alt="Открыть"></picture></a>Аналитика данных и автоматизация</h3>
+
+От интеграции систем до управленческой отчётности
+
 ## Образование
 
 <picture>
@@ -44,14 +50,9 @@
 
 ## Опыт работы
 
-<p>
-<picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-work-final-mobile.svg">
-  <img align="top" width="100%" src="./assets/contacts/lagrange-work-final-compact.svg" alt="ГК «Лагранж». Финансовый аналитик / Аналитик данных. Апрель 2024 – декабрь 2026. 2 года 9 месяцев.">
-</picture><br>
-<picture><source media="(max-width: 620px)" width="46.03%" height="1" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-detail-spacing.svg"><img width="32.31%" height="1" src="./assets/contacts/lagrange-detail-spacing.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><picture><source media="(max-width: 620px)" width="52%" height="24" srcset="https://raw.githubusercontent.com/Pynzar/Pynzar/main/assets/contacts/lagrange-work-final-detail.svg"><img width="184" height="24" src="./assets/contacts/lagrange-work-final-detail.svg" alt="Подробнее об опыте →"></picture></a>
-</p>
+<h3><picture><img align="left" width="13%" src="./assets/contacts/lagrange-profile-logo.svg" alt=""></picture><picture><img align="right" width="23" height="1" src="./assets/contacts/analytics-portfolio-inset.svg" alt=""></picture><a href="https://github.com/Pynzar/LagrangeGroup"><picture><img align="right" width="128" height="42" src="./assets/contacts/lagrange-profile-more.svg" alt="Подробнее об опыте"></picture></a>Финансовый аналитик / Аналитик данных</h3>
 
+<strong>ГК «Лагранж»</strong> &nbsp;·&nbsp; апр. 2024 – дек. 2026 &nbsp;·&nbsp; 2 года 9 месяцев
 
 ___
 

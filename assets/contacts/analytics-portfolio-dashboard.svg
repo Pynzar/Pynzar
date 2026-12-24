@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16384" height="9742" viewBox="0 0 111 66" role="img" shape-rendering="geometricPrecision"><title>Сбор данных и аналитика</title><style>.title,.action{fill:#1f2328}.sub{fill:#465868}.dots{fill:#a5becf}@media(prefers-color-scheme:dark){.title,.action{fill:#f0f6fc}.sub{fill:#b5c5ce}.dots{fill:#637d93}}</style><defs>
+<linearGradient id="case" x1="0" y1="0" x2=".22" y2="1"><stop stop-color="#5786f8"/><stop offset=".07" stop-color="#254595"/><stop offset=".32" stop-color="#142c70"/><stop offset=".84" stop-color="#0d2461"/><stop offset="1" stop-color="#061039"/></linearGradient>
+<linearGradient id="pane" x2=".7" y2="1"><stop stop-color="#020d32"/><stop offset="1" stop-color="#071b51"/></linearGradient>
+<linearGradient id="ocean" x1=".2" y1="1" x2=".68" y2="0"><stop stop-color="#004bfa"/><stop offset=".6" stop-color="#009dff"/><stop offset="1" stop-color="#40d5ff"/></linearGradient>
+<linearGradient id="blue" x2=".4" y2="1"><stop stop-color="#0e8aff"/><stop offset=".45" stop-color="#004eff"/><stop offset="1" stop-color="#0025c7"/></linearGradient>
+<linearGradient id="aqua" x2=".32" y2="1"><stop stop-color="#04ecf2"/><stop offset="1" stop-color="#0087a1"/></linearGradient>
+<linearGradient id="orange" x2=".3" y2="1"><stop stop-color="#ffe641"/><stop offset=".51" stop-color="#ffa006"/><stop offset="1" stop-color="#f06100"/></linearGradient>
+<radialGradient id="shine"><stop stop-color="#ffb130" stop-opacity=".45"/><stop offset="1" stop-color="#ffa126" stop-opacity="0"/></radialGradient>
+</defs>
+<g fill="none" stroke-width="6.4" stroke-linecap="round">
+<path d="M9 14C28 14 19 31 36 31" stroke="url(#blue)"/>
+<path d="M9 35Q24 34.85 35 35" stroke="#00c8d2"/>
+<path d="M9 56C28 56 19 40 36 40" stroke="url(#orange)"/>
+</g>
+<circle cx="9" cy="14" r="7.7" fill="url(#blue)"/><circle cx="9" cy="35" r="7.7" fill="url(#aqua)"/><circle cx="9" cy="56" r="7.7" fill="url(#orange)"/>
+<g fill="#fff" fill-opacity=".88"><circle cx="9" cy="14" r="3.45"/><circle cx="9" cy="35" r="3.45"/><circle cx="9" cy="56" r="3.45"/></g>
+<rect x="31" y="2" width="78" height="62" rx="11.5" fill="url(#case)" stroke="#122e70" stroke-width=".6"/>
+<rect x="32.6" y="16" width="74.8" height="46.5" rx="7.7" fill="url(#pane)" stroke="#496cf9" stroke-opacity=".32" stroke-width=".6"/>
+<circle cx="42" cy="9.5" r="2.8" fill="#ff625e"/><circle cx="50" cy="9.5" r="2.8" fill="#ffc629"/><circle cx="58" cy="9.5" r="2.8" fill="#46eb99"/>
+<path d="M36 56 45 46 51 49 62 39 70 44 81 32 89 38 100 24V53Q100 58 95 58H40Q37 58 36 56" fill="url(#ocean)"/>
+<path d="M36 56 45 46 51 49 62 39 70 44 81 32 89 38 100 24" stroke="#fffdf5" stroke-width="3.45" fill="none" stroke-linejoin="round"/>
+<circle cx="100" cy="24" r="10" fill="url(#shine)"/><circle cx="100" cy="24" r="4.2" fill="url(#orange)"/></svg>
